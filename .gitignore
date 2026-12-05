@@ -1,0 +1,45 @@
+# ---- Python 运行时 ----
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ---- 打包与分发 ----
+build/
+dist/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# ---- 虚拟环境 ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- 测试与覆盖率 ----
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# ---- 静态检查 ----
+.mypy_cache/
+.ruff_cache/
+.pytype/
+
+# ---- 文档构建 ----
+docs/_build/
+
+# ---- 环境变量与密钥（保留示例文件）----
+.env
+.env.*
+!.env.example
+
+# ---- 编辑器与系统 ----
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
